@@ -1,9 +1,7 @@
-/* Firebase Console のウェブアプリ設定を、下の {} に貼り付けます。
- * Firebase未設定時は、同一ブラウザの複数タブでだけ動くデモモードです。 */
 window.CASINO_FIREBASE_CONFIG = {
-  // apiKey: "...",
-  // authDomain: "...",
-  // databaseURL: "https://YOUR-PROJECT-default-rtdb.asia-southeast1.firebasedatabase.app",
-  // projectId: "...",
-  // appId: "..."
+  apiKey: "AIzaSyBGz5qBD5f5BGJg5ZsEUDAFXKJr7bkN9dg",
+  authDomain: "year-end-casino-live-2026.firebaseapp.com",
+  databaseURL: "https://year-end-casino-live-2026-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "year-end-casino-live-2026",
+  appId: "1:412727506513:web:202c5efcc924ba9a4b2a70"
 };
