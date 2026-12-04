@@ -11,7 +11,7 @@
 </head>
 <body>
 <main class="shell"><header class="top"><span class="brand">YEAR-END CASINO</span><span id="badge" class="badge">接続を確認中</span></header><div id="app"></div></main>
-<script src="firebase-config.js"></script>
+<script src="firebase-config.js?v=2"></script>
 <script>
 (()=>{
   const cfg=window.CASINO_FIREBASE_CONFIG||{}, $=id=>document.getElementById(id), fmt=n=>new Intl.NumberFormat('ja-JP').format(n||0), esc=s=>String(s??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])), clean=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6), key=r=>'yearend-casino-room-'+r;
